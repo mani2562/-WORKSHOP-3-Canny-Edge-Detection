@@ -184,8 +184,3 @@ This experiment demonstrates how Gaussian smoothing improves image quality for e
 
 ---
 
-**Submitted by:** Manikandan G
-
-**Registration Number:** 212225040224
-
-**Date:** 05-12-2026
